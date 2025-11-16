@@ -1,0 +1,54 @@
+# Chatbot Simples com Groq
+
+Esse é um chatbot simples utilizando a API da groq somente para estudo.  
+Ele roda diretamente no terminal e permite conversas em tempo real, mantendo o histórico de mensagens para dar contexto às respostas.
+
+---
+
+## Funcionalidades
+
+- Conversa interativa no terminal  
+
+- Suporte a múltiplos modelos da Groq (ex.: `llama-3.1-8b-instant`)  
+
+- Carregamento seguro da chave de API via arquivo `.env`  
+
+- Estrutura simples e fácil de expandir  
+
+---
+
+## Tecnologias utilizadas
+
+- Python 3.10+  
+- Groq SDK (https://console.groq.com)  
+- python-dotenv
+
+---
+
+## Como rodar
+
+1. Clone este repositório:
+
+   ```bash
+
+   git clone https://github.com/seu-usuario/chatbot-simples-com-groq.git
+
+   cd chatbot-simples-com-groq
+
+- Instale as dependências:
+
+pip install -r requirements.txt
+
+- Crie um arquivo .env na raiz do projeto e adicione sua chave da Groq:
+
+GROQ_API_KEY=gsk_sua_chave_aqui
+
+- Se quiser mudar a pensonalidade dele basta adicionar qualquer instrução no content de mensagens
+
+
+- Execute o chatbot:
+
+python main.py
+
+
+
